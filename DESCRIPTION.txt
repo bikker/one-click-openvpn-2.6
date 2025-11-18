@@ -1,0 +1,1 @@
+🚀 One-Click OpenVPN 2.6 installer for Ubuntu - Automated production-ready VPN server setup with enterprise-grade encryption (AES-256-GCM, TLS 1.3), automatic PKI management, firewall configuration, and ready-to-use client configs in minutes.
